@@ -29,3 +29,38 @@ Generates AI reply based on:
 - conversation history  
 
 **Response:**
+ {
+  "reply": "Sure! Here’s our updated price list...",
+  "intent": "price_request"
+ }
+
+---
+
+## 📨 3. WhatsApp Sender
+
+### **POST /whatsapp/send**
+Sends text or media messages to the user.
+
+---
+
+## 💾 4. Leads
+
+### **GET /leads**
+Fetch list of leads.
+
+### **POST /leads**
+Store a new lead.
+
+### **GET /leads/export**
+Exports CSV file.
+
+---
+
+## 📈 5. Analytics
+
+### **GET /analytics**
+Returns:
+- daily lead count  
+- weekly aggregate  
+- monthly summary  
+
